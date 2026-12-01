@@ -1,0 +1,6 @@
+{
+  "name": "Graha Pustaka — Perpustakaan & Pusat Literasi",
+  "description": "Portal resmi Perpustakaan Graha Pustaka untuk penelusuran katalog koleksi, akses e-resources ilmiah, layanan pemustaka, profil institusi, dan agenda kegiatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
